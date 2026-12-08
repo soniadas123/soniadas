@@ -89,7 +89,7 @@ Satellite imagery analysis and interactive web apps built in the Earth Engine Co
 <div class="project-card" markdown>
 ![](../assets/images/bengaluru-corona-1965.png)
 
-**[GEE Project](sample-project.md)**
+**[Bengaluru in 1965](sample-project.md)**
 
 A Google Earth Engine web app visualising 1965 CORONA satellite imagery of Bengaluru to
 push the baseline for studying urban growth back beyond Landsat.

@@ -14,7 +14,31 @@ CHECKLIST FOR THIS PAGE:
 Standalone maps and older work that do not have a full project write-up of their own.
 Some of it goes back to 2015, but it still shows the skills the newer work is built on.
 
+:fontawesome-brands-linkedin: I share a new map every week on
+[LinkedIn](https://www.linkedin.com/in/sonia-das-77b05258/){ target="_blank" rel="noopener" },
+so that is the place to see my most recent work.
+
 <div class="grid" markdown>
+
+<div class="project-card" markdown>
+[![Bengaluru's valleys, lakes, lost lakes and stormwater drains over the FABDEM bare-earth elevation model](assets/images/bengaluru-valleys-fabdem-drains.jpg)](assets/images/bengaluru-valleys-fabdem-drains-full.png){ target="_blank" rel="noopener" title="Click to view the full-size map" }
+
+**Bengaluru Visualised in FABDEM**
+
+FABDEM (Forest And Buildings removed Copernicus 30m DEM) is a free, global bare-earth elevation
+model. It starts from Copernicus GLO-30 and uses machine learning to remove the height of
+buildings and trees, so the surface is closer to the actual ground. It covers the whole world at
+1 arc-second, about 30 m. It's also cloud native. The tiles are available as Cloud-Optimised
+GeoTIFFs, so you can stream just the area you need.
+
+For a city like Bengaluru, this dataset is important for analysis. Most elevation models record
+rooftops and tree canopy, which hide the valley floors that water actually follows.
+
+If you work on drainage, flood risk or heritage in Indian cities, do give FABDEM a try. It's free
+for research and non-commercial work.
+
+`FABDEM` `Cloud Native Remote Sensing` `Hydrology`
+</div>
 
 <div class="project-card" markdown>
 [![Map of metro stations in Bengaluru over Sentinel-2 imagery](assets/images/metro-stations-bengaluru-2024.jpg)](assets/images/metro-stations-bengaluru-2024-full.jpg){ target="_blank" rel="noopener" title="Click to view the full-size map" }

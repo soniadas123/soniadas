@@ -22,28 +22,13 @@ CHECKLIST FOR THIS PAGE:
   <h1>Sonia Das</h1>
   <p><strong>Geospatial Specialist</strong></p>
   <p><em>Urban Planning &amp; Mobility | Remote Sensing | Python</em></p>
-</div>
-
----
-
-<div class="featured-project" markdown>
-
-![Bengaluru Water Map](assets/images/bengaluru-water-map-thumb.png)
-
-<div markdown>
-
-<p class="featured-label">What's new</p>
-
-### Bengaluru Water Map
-
-A ward-by-ward map of Bengaluru's lakes, lost lakes and stormwater drains, built on data from
-Building a Resilient Bengaluru. Generates printable ward reports and reports for any uploaded
-KML area.
-
-[Open the map :material-arrow-right:](https://soniadas123.github.io/bengaluru-water-map/version4/){ .md-button .md-button--primary target="_blank" rel="noopener" }
-[Read more](projects/bengaluru-water-map.md){ .md-button }
-
-</div>
+  <p>10 years of GIS and remote sensing &middot; Based in Bengaluru, India &middot; Open to new roles</p>
+  <p class="hero-buttons">
+    <a href="experience/" class="md-button md-button--primary">Experience</a>
+    <a href="projects/" class="md-button">Projects</a>
+    <a href="https://www.linkedin.com/in/sonia-das-77b05258/" class="md-button" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="contact/" class="md-button">Contact</a>
+  </p>
 </div>
 
 ---
@@ -117,7 +102,28 @@ and archaeology, with community-engaged fieldwork and survey design.
 ---
 
 [View My Projects :material-arrow-right:](projects/index.md){ .md-button .md-button--primary }
+[Full Experience :material-arrow-right:](experience.md){ .md-button }
 
+---
+
+<div class="featured-project" markdown>
+
+![Geospatial Heritage Science](assets/images/agentic-invisible-atlas.png)
+
+<div markdown>
+
+<p class="featured-label">What's new</p>
+
+### Geospatial Heritage Science
+
+A free course for archaeology and history students who have never used remote sensing or GIS.
+Ten short lessons cover satellite imagery, cropmarks and NDVI, old maps, declassified 1960s-70s
+satellite photos, terrain and GPS ground-truthing, using QGIS, Google Earth and free data.
+
+[Open the course :material-arrow-right:](https://soniadas123.github.io/geospatial-heritage-science/){ .md-button .md-button--primary target="_blank" rel="noopener" }
+
+</div>
+</div>
 
 ---
 
@@ -134,12 +140,14 @@ and archaeology, with community-engaged fieldwork and survey design.
     - ERDAS Imagine & LPS photogrammetry — DEMs from Cartosat stereo imagery
     - Google Earth Engine
 
--   :material-code-braces:{ .lg .middle } **Programming**
+-   :material-code-braces:{ .lg .middle } **Programming & Web**
 
     ---
 
     - Python, R, JavaScript
     - Excel for data analysis
+    - GitHub and GitHub Pages
+    - Static site generators (MkDocs)
 
 -   :material-map:{ .lg .middle } **Python for Mapping & Cloud-Native Geospatial**
 
@@ -164,13 +172,6 @@ and archaeology, with community-engaged fieldwork and survey design.
     - Funded research: BSF Small Grants Programme, SERB, ISRO
     - Peer-reviewed publication — 5 journal articles, 2 book chapters
 
--   :material-web:{ .lg .middle } **Web & Portfolio Tools**
-
-    ---
-
-    - GitHub and GitHub Pages
-    - Static site generators (MkDocs)
-
 -   :material-robot-outline:{ .lg .middle } **AI-Assisted Geospatial Workflows**
 
     ---
@@ -185,21 +186,17 @@ and archaeology, with community-engaged fieldwork and survey design.
 
 ## Connect
 
-[GitHub](https://github.com/soniadas123){ .md-button }
-[LinkedIn](https://www.linkedin.com/in/sonia-das-77b05258/){ .md-button }
+<div class="connect-box" markdown>
 
----
+I am open to work opportunities, collaborations and project discussions.
 
-<div class="course-banner" markdown>
+:material-email: **Email:** [sonia.scholarship.2021@gmail.com](mailto:sonia.scholarship.2021@gmail.com)<br>
+:material-school: **Course queries:** [sonia.geoai@gmail.com](mailto:sonia.geoai@gmail.com)
 
-**NEW COURSE** · **Mapping with Kids**
+[Email me](mailto:sonia.scholarship.2021@gmail.com){ .md-button .md-button--primary }
+[LinkedIn](https://www.linkedin.com/in/sonia-das-77b05258/){ .md-button target="_blank" rel="noopener" }
+[GitHub](https://github.com/soniadas123){ .md-button target="_blank" rel="noopener" }
 
-A hands-on GIS course for kids aged 10-15: learn how satellites see the Earth, then build a
-real map of India from scratch.
-
-For upcoming batches and bookings, follow
-[@mapicorns on Instagram](https://www.instagram.com/mapicorns/){ target="_blank" rel="noopener" }
-
-[Course details :material-arrow-right:](resources.md#mapping-with-kids){ .md-button .md-button--primary }
+I also teach GIS: see my [courses for students and kids](resources.md).
 
 </div>

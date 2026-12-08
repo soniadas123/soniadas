@@ -83,9 +83,10 @@ plugins:
 
 nav:
   - Home: index.md
+  - Experience: experience.md
   - Projects:
     - "All Projects": projects/index.md
-    - "GEE Project": projects/sample-project.md
+    - "Bengaluru in 1965": projects/sample-project.md
     - "Built-up Growth": projects/bengaluru-builtup-growth.md
     - "Resilient Bengaluru": projects/resilient-bengaluru.md
     - "Bengaluru Water Map": projects/bengaluru-water-map.md
@@ -95,10 +96,7 @@ nav:
     # 2. Edit the new file with your project content
     # 3. Add a line below (same format): - "Your Project Title": projects/your-project-name.md
     # 4. Add a project card on docs/projects/index.md
+  - "Map Gallery": map-gallery.md
   - Publications: publications.md
-  - Experience: experience.md
-  - Certifications: certifications.md
-  - "Map Gallery":
-    - "All Maps": map-gallery.md
-    - "Resources": resources.md
+  - Teaching: resources.md
   - Contact: contact.md

@@ -21,5 +21,6 @@ Feel free to reach out through any of the channels below.
 | | |
 |---|---|
 | :material-email: **Email** | [sonia.scholarship.2021@gmail.com](mailto:sonia.scholarship.2021@gmail.com) |
+| :material-school: **Course queries** | [sonia.geoai@gmail.com](mailto:sonia.geoai@gmail.com) |
 | :fontawesome-brands-github: **GitHub** | [github.com/soniadas123](https://github.com/soniadas123) |
 | :fontawesome-brands-linkedin: **LinkedIn** | [linkedin.com/in/sonia-das-77b05258](https://www.linkedin.com/in/sonia-das-77b05258/) |

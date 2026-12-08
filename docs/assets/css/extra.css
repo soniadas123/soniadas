@@ -30,6 +30,30 @@
   margin-bottom: 0.25rem;
 }
 
+.md-typeset .hero .hero-buttons {
+  margin-top: 0.75rem;
+}
+
+.md-typeset .hero .hero-buttons .md-button {
+  margin: 0.2rem;
+}
+
+/* Connect panel at the bottom of the Home page */
+.connect-box {
+  text-align: center;
+  padding: 1.25rem 1rem;
+  background: rgba(232, 240, 254, 0.8);
+  border-radius: 8px;
+}
+
+[data-md-color-scheme="slate"] .connect-box {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.md-typeset .connect-box .md-button {
+  margin: 0.2rem;
+}
+
 .hero + hr {
   margin-top: 0.5rem;
 }

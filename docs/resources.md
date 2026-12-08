@@ -3,26 +3,45 @@ hide:
   - toc
 ---
 
-# Resources
+# Teaching
 
-Teaching material, code and videos I have put together for people picking up these tools.
+Courses, teaching material and videos I have put together for people picking up these tools.
 
-- **Python for Urban Planners** [In development] —
-  Beginner friendly Google Colab notebooks that teach Python for spatial analysis using real
-  Indian urban datasets. A work in progress: so far it covers mapping Bengaluru's 369 GBA wards
-  and turning a citizen field audit into a public dashboard, with more on the way.
+## Courses { #courses }
 
-## Mapping with Kids { #mapping-with-kids }
+<div class="grid cards" markdown>
 
-**[Mapping with Kids](https://github.com/soniadas123/mapping-with-kids)** — a hands-on GIS
-course for children aged 10-15. Kids learn how satellites see the Earth, then build a real
-map of India from scratch: an outline map with a satellite view, famous places as labelled
-dots, distance zones around their own city, and a final map project of their own.
+-   :material-bank:{ .lg .middle } **Geospatial Heritage Science** · *New*
 
-No prior experience needed, just a laptop and a web browser.
+    ---
 
-For upcoming batches and bookings, follow
-[@mapicorns on Instagram](https://www.instagram.com/mapicorns/){ target="_blank" rel="noopener" }.
+    A free course for archaeology and history students new to remote sensing and GIS. Ten short
+    lessons on satellite imagery, cropmarks and NDVI, old maps, declassified satellite photos,
+    terrain and GPS ground-truthing, using QGIS and free data.
+
+    [Open the course :material-arrow-right:](https://soniadas123.github.io/geospatial-heritage-science/){ target="_blank" rel="noopener" }
+
+-   :material-map-marker-radius:{ .lg .middle } **Mapping with Kids** <span id="mapping-with-kids"></span>
+
+    ---
+
+    A hands-on GIS course for kids aged 10-15: how satellites see the Earth, then building a map
+    of India from scratch. No experience needed, just a laptop and a web browser. For upcoming
+    batches, follow [@mapicorns](https://www.instagram.com/mapicorns/){ target="_blank" rel="noopener" }.
+
+    [Open the course :material-arrow-right:](https://soniadas123.github.io/mapping-with-kids/){ target="_blank" rel="noopener" }
+
+-   :material-language-python:{ .lg .middle } **Python for Urban Planners** · *In development*
+
+    ---
+
+    Beginner-friendly Google Colab notebooks that teach Python for spatial analysis with real
+    Indian urban data. So far: mapping Bengaluru's 369 GBA wards and turning a citizen field
+    audit into a public dashboard, with more on the way.
+
+</div>
+
+:material-email: For course-related queries, write to [sonia.geoai@gmail.com](mailto:sonia.geoai@gmail.com).
 
 ## Mapping videos on Instagram { #instagram }
 
