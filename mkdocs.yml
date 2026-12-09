@@ -98,5 +98,5 @@ nav:
     # 4. Add a project card on docs/projects/index.md
   - "Map Gallery": map-gallery.md
   - Publications: publications.md
-  - Teaching: resources.md
+  - Learning Resources: resources.md
   - Contact: contact.md

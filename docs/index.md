@@ -22,7 +22,7 @@ CHECKLIST FOR THIS PAGE:
   <h1>Sonia Das</h1>
   <p><strong>Geospatial Specialist</strong></p>
   <p><em>Urban Planning &amp; Mobility | Remote Sensing | Python</em></p>
-  <p>10 years of GIS and remote sensing &middot; Based in Bengaluru, India &middot; Open to new roles</p>
+  <p>6+ years of GIS and remote sensing &middot; Based in Bengaluru, India &middot; Open to new roles</p>
   <p class="hero-buttons">
     <a href="experience/" class="md-button md-button--primary">Experience</a>
     <a href="projects/" class="md-button">Projects</a>
@@ -37,7 +37,7 @@ CHECKLIST FOR THIS PAGE:
 
 <div class="about-text" markdown>
 
-My work over the past ten years has focused on applying geospatial analysis to urban planning,
+My work over the past 6+ years has focused on applying geospatial analysis to urban planning,
 mobility, and archaeology across research institutions, consulting projects, and interdisciplinary
 collaborations. I work extensively with QGIS, ArcGIS Pro, Google Earth Engine, and Python to build
 workflows, dashboards, and spatial decision-support tools.

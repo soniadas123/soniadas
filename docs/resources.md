@@ -3,9 +3,9 @@ hide:
   - toc
 ---
 
-# Teaching
+# Learning Resources
 
-Courses, teaching material and videos I have put together for people picking up these tools.
+Free courses and videos I have put together for people picking up these tools.
 
 ## Courses { #courses }
 
