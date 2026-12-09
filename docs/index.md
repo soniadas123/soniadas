@@ -24,10 +24,8 @@ CHECKLIST FOR THIS PAGE:
   <p><em>Urban Planning &amp; Mobility | Remote Sensing | Python</em></p>
   <p>6+ years of GIS and remote sensing &middot; Based in Bengaluru, India &middot; Open to new roles</p>
   <p class="hero-buttons">
-    <a href="experience/" class="md-button md-button--primary">Experience</a>
-    <a href="projects/" class="md-button">Projects</a>
+    <a href="projects/" class="md-button md-button--primary">Projects</a>
     <a href="https://www.linkedin.com/in/sonia-das-77b05258/" class="md-button" target="_blank" rel="noopener">LinkedIn</a>
-    <a href="contact/" class="md-button">Contact</a>
   </p>
 </div>
 
